@@ -1,4 +1,7 @@
-/*dados fictícios*/
+/**
+ * Dados do Supermercado Peg Pag — edite aqui e o site inteiro se atualiza.
+ * Só entram dados confirmados pela empresa.
+ */
 
 export type FaixaHorario = { abre: string; fecha: string };
 
