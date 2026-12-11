@@ -1,0 +1,5 @@
+[build]
+  command = "bun run build"
+  # TanStack Start + Nitro (netlify preset) writes the static client assets to
+  # `dist/` and the SSR function to `.netlify/functions-internal/server`.
+  publish = "dist"
